@@ -52,13 +52,15 @@ The report documents research, unsuccessful approaches, observed behavior, techn
 
 ---
 
-## Certifications & Credentials
+## Certifications & Professional Training
 
-- [ISC2 Certified in Cybersecurity (CC)](https://www.credly.com/badges/f4469327-8932-4dea-a68a-ddd96438be20/public_url)
-- [TryHackMe Security 101 (SEC1)](https://www.credly.com/badges/5cb21cf2-f95a-41c0-89c5-cd994543f9fa/public_url)
-- [Google Cybersecurity Professional Certificate](https://www.credly.com/badges/7cb3a47a-1ff6-412b-9dc1-aedc5f74c0a4/public_url)
-- [Google IT Support Professional Certificate](https://www.credly.com/badges/7953fda7-8f4f-4f4a-bb5a-5c0d96a3aa10/public_url)
-- [Google AI Fundamentals](https://www.credly.com/badges/f66208e8-1910-438b-ac8c-f2f8f69ba258/public_url)
+- **ISC2** — Certified in Cybersecurity (CC)
+- **Cisco** — Network Technician Career Path
+- **Google** — Cybersecurity Professional Certificate
+- **TryHackMe** — Cyber Security 101 (SEC1)
+- **Google** — IT Support Professional Certificate
+
+[View All Verified Credentials on Credly](https://www.credly.com/users/kirby-won)
 
 ---
 
