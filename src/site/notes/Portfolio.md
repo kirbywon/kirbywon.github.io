@@ -64,6 +64,3 @@ The report documents research, unsuccessful approaches, observed behavior, techn
 
 ---
 
-## Resume
-
-[View / Download Resume (PDF)](/files/Kirby_Won_Resume.pdf)
